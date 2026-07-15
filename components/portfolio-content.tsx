@@ -70,13 +70,13 @@ export function PortfolioContent() {
             <div>
               <p className="mb-5 font-mono text-sm tracking-widest text-muted">CYBERSECURITY / ENGINEERING</p>
               <h1 className="max-w-5xl text-balance text-5xl font-semibold leading-[0.98] tracking-[-0.055em] text-foreground sm:text-7xl lg:text-[6.6rem]">
-                Securing systems.<br /><span className="text-accent">Understanding</span> machines.
+                Securing systems.<br /><span className="text-accent text-glow">Understanding</span> machines.
               </h1>
               <p className="mt-8 max-w-2xl text-pretty text-base leading-relaxed text-muted sm:text-lg">
                 I&apos;m Ishu Sachan, a cybersecurity-focused engineer building practical skills in ethical hacking, threat detection, and network analysis—with an industrial instrumentation background that keeps security grounded in how real systems operate.
               </p>
               <div className="mt-10 flex flex-wrap gap-3">
-                <a href="#work" className="inline-flex h-12 items-center gap-2 bg-accent px-5 font-mono text-xs font-semibold tracking-wider text-accent-foreground transition-colors hover:bg-accent-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground">
+                <a href="#work" className="btn-glow inline-flex h-12 items-center gap-2 bg-accent px-5 font-mono text-xs font-semibold tracking-wider text-accent-foreground transition-colors hover:bg-accent-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground">
                   EXPLORE MY WORK <ArrowDown aria-hidden="true" className="size-4" />
                 </a>
                 <a href="/ishu-sachan-resume.pdf" download className="inline-flex h-12 items-center gap-2 border border-line px-5 font-mono text-xs font-semibold tracking-wider text-foreground transition-colors hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
@@ -105,10 +105,10 @@ export function PortfolioContent() {
             {projects.map((project) => {
               const Icon = project.icon;
               return (
-                <article key={project.title} className="group bg-background p-6 transition-colors hover:bg-surface md:p-9">
+                <article key={project.title} className="card-elevated group p-6 md:p-9">
                   <div className="flex items-start justify-between">
                     <span className="font-mono text-xs text-muted">{project.index} / {project.date}</span>
-                    <Icon aria-hidden="true" className="size-6 text-accent" />
+                    <Icon aria-hidden="true" className="size-6 text-accent transition-[filter] group-hover:icon-glow" />
                   </div>
                   <h3 className="mt-16 max-w-md text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">{project.title}</h3>
                   <p className="mt-4 max-w-lg text-sm leading-relaxed text-muted">{project.description}</p>
@@ -128,8 +128,8 @@ export function PortfolioContent() {
           <SectionLabel number="02">CAPABILITIES</SectionLabel>
           <div className="grid gap-px bg-line md:grid-cols-3">
             {capabilities.map(({ title, text, icon: Icon }, index) => (
-              <article key={title} className="bg-surface p-7 md:p-9">
-                <div className="flex items-center justify-between"><Icon aria-hidden="true" className="size-6 text-accent" /><span className="font-mono text-xs text-muted">0{index + 1}</span></div>
+              <article key={title} className="group bg-surface p-7 transition-colors hover:bg-surface-2 md:p-9">
+                <div className="flex items-center justify-between"><Icon aria-hidden="true" className="size-6 text-accent transition-[filter] group-hover:icon-glow" /><span className="font-mono text-xs text-muted">0{index + 1}</span></div>
                 <h3 className="mt-12 text-xl font-semibold text-foreground">{title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted">{text}</p>
               </article>
@@ -192,7 +192,7 @@ export function PortfolioContent() {
         <div className="mx-auto max-w-7xl">
           <SectionLabel number="05">CONTACT</SectionLabel>
           <div className="flex flex-col justify-between gap-10 lg:flex-row lg:items-end">
-            <div><h2 className="max-w-3xl text-balance text-5xl font-semibold leading-tight tracking-[-0.04em] text-foreground sm:text-7xl">Let&apos;s build more <span className="text-accent">secure</span> systems.</h2><p className="mt-6 max-w-xl text-base leading-relaxed text-muted">I&apos;m interested in cybersecurity opportunities where curiosity, hands-on analysis, and engineering discipline matter.</p></div>
+            <div><h2 className="max-w-3xl text-balance text-5xl font-semibold leading-tight tracking-[-0.04em] text-foreground sm:text-7xl">Let&apos;s build more <span className="text-accent text-glow">secure</span> systems.</h2><p className="mt-6 max-w-xl text-base leading-relaxed text-muted">I&apos;m interested in cybersecurity opportunities where curiosity, hands-on analysis, and engineering discipline matter.</p></div>
             <a href="mailto:sachanishu55@gmail.com" className="group inline-flex items-center gap-4 self-start border-b border-accent pb-2 text-lg font-semibold text-foreground transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent lg:self-auto">
               <Mail aria-hidden="true" className="size-5 text-accent" /> sachanishu55@gmail.com <ArrowUpRight aria-hidden="true" className="size-5 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </a>
